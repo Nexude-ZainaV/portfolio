@@ -13,7 +13,7 @@ It started as a web game. I rebuilt it from scratch in Godot 4 (pure
 GDScript), Windows and Steam first, with Android next. It has six languages
 and optional online PvP, where a server replays every fight before it counts.
 
-Status: Steam Early Access is planned for October 29, 2026. Android has a
+Status: on Steam in Early Access since October 28, 2026. Android has a
 test build but no store listing yet.
 
 My role: designer and engineer. Everything from the physics to the store page.

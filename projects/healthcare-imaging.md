@@ -29,7 +29,9 @@ over the DICOM network to a PACS, and exports encrypted ZIP files. It's
 packaged as an installer so clinical staff who aren't technical can use it.
 
 Built with Electron, Node.js and Java (PixelMed). The code is private, but I'm
-happy to walk through it.
+happy to walk through it. For a public look at how I model this domain, see
+[java-dicom-deidentifier](https://github.com/Nexude-ZainaV/java-dicom-deidentifier), a separate teaching sample
+written from scratch with invented data.
 
 ## How it shapes the software I build
 

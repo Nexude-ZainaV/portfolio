@@ -28,7 +28,7 @@ that work and made to run on their own.
 | [HuniWhisp](projects/huniwhisp.md) | Anonymous journaling and community platform. Live on web and Android, about 4,200 members | Next.js 16 · React 19 · TypeScript · MySQL (AWS RDS) · Capacitor · Docker · GitHub Actions |
 | [Nexudeit](projects/nexudeit.md) | Peer-to-peer marketplace with escrow-style trade protection on card holds | Next.js 16 · React 19 · TypeScript · Prisma · MySQL · Stripe · AWS |
 | [Healthcare imaging](projects/healthcare-imaging.md) | Eight years in hospital PACS operations, plus DICOM Cleaner Pro, a tool that strips patient information from images | PACS · DICOM · HIPAA · Electron · Java (PixelMed) |
-| [Stellar Forge](projects/stellar-forge.md) | Physics auto battler where you forge stars and planets. Steam Early Access planned for October 29, 2026 | Godot 4 · GDScript · TypeScript (match server) |
+| [Stellar Forge](projects/stellar-forge.md) | Physics auto battler where you forge stars and planets. On Steam in Early Access since October 28, 2026 | Godot 4 · GDScript · TypeScript (match server) |
 | [Trovio](projects/trovio.md) | Collection and inventory platform: catalogue, share and value what you collect | Next.js 16 · React 19 · TypeScript · MySQL 8 · Capacitor 7 · PWA |
 | [KinStation](projects/kinstation.md) | Pet information platform: encyclopedia, medical history, first aid, directories | Next.js 16 · React 19 · TypeScript · Prisma |
 | [Gaia's Cradle](projects/gaias-cradle.md) | Creature breeding and genetics survival simulation | Unity · C# · Blender |
@@ -48,8 +48,8 @@ schemas or security controls.
 
 ## Open-source projects
 
-These ones are public and MIT-licensed. They're small but complete, one per
-language I use, each with tests, CI and a README explaining the decisions.
+These ones are public and MIT-licensed. They're small but complete, each with
+tests, CI and a README explaining the decisions.
 
 | Project | What it shows | Stack |
 |---|---|---|
@@ -61,6 +61,9 @@ language I use, each with tests, CI and a README explaining the decisions.
 | [dotnet-expense-api](https://github.com/Nexude-ZainaV/dotnet-expense-api) | Minimal APIs, EF Core, money kept in integer cents, integration tests | C# · .NET 10 · xUnit |
 | [python-task-api](https://github.com/Nexude-ZainaV/python-task-api) | Layered FastAPI service, sorting and search that can't be injected into | Python · FastAPI · pytest |
 | [sql-ecommerce-analytics](https://github.com/Nexude-ZainaV/sql-ecommerce-analytics) | Ten business reports: window functions, cohorts, top-N per group | SQL |
+| [java-dicom-deidentifier](https://github.com/Nexude-ZainaV/java-dicom-deidentifier) | OOP basics on a DICOM header: abstract studies, swappable cleaning actions, fail-closed rules | Java 21 · Maven · JUnit 5 |
+| [dotnet-radiology-worklist](https://github.com/Nexude-ZainaV/dotnet-radiology-worklist) | OOP basics: order subclasses, a guarded status flow, escalation behind an interface | C# · .NET 10 · xUnit |
+| [python-lab-results](https://github.com/Nexude-ZainaV/python-lab-results) | OOP basics in Python: abstract base classes, properties, frozen dataclasses | Python · pytest |
 | [cpp-library-system](https://github.com/Nexude-ZainaV/cpp-library-system) | Polymorphism, STL algorithms, C++20 dates | C++20 · CMake |
 | [c-inventory-cli](https://github.com/Nexude-ZainaV/c-inventory-cli) | Manual memory management, CSV persistence, sanitizer builds | C11 · CMake |
 
