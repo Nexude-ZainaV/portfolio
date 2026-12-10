@@ -28,9 +28,11 @@ that work and made to run on their own.
 | [HuniWhisp](projects/huniwhisp.md) | Anonymous journaling and community platform. Live on web and Android, about 4,200 members | Next.js 16 · React 19 · TypeScript · MySQL (AWS RDS) · Capacitor · Docker · GitHub Actions |
 | [Nexudeit](projects/nexudeit.md) | Peer-to-peer marketplace with escrow-style trade protection on card holds | Next.js 16 · React 19 · TypeScript · Prisma · MySQL · Stripe · AWS |
 | [Healthcare imaging](projects/healthcare-imaging.md) | Eight years in hospital PACS operations, plus DICOM Cleaner Pro, a tool that strips patient information from images | PACS · DICOM · HIPAA · Electron · Java (PixelMed) |
+| [Missed-Call Rescue](projects/missed-call-rescue.md) | Answers a small business's missed calls by text or voice and turns them into leads. In development, 684 unit tests | Next.js 16 · React 19 · TypeScript · Node.js · WebSockets · MySQL · Prisma · Twilio · Stripe |
 | [Stellar Forge](projects/stellar-forge.md) | Physics auto battler where you forge stars and planets. On Steam in Early Access since October 28, 2026 | Godot 4 · GDScript · TypeScript (match server) |
 | [Trovio](projects/trovio.md) | Collection and inventory platform: catalogue, share and value what you collect | Next.js 16 · React 19 · TypeScript · MySQL 8 · Capacitor 7 · PWA |
-| [KinStation](projects/kinstation.md) | Pet information platform: encyclopedia, medical history, first aid, directories | Next.js 16 · React 19 · TypeScript · Prisma |
+| [KinStation](projects/kinstation.md) | Pet information platform: encyclopedia, medical history, first aid, directories. Live, with a four-round security review | Next.js 16 · React 19 · TypeScript · Prisma · MySQL · GitHub Actions |
+| [Marginalize](projects/marginalize.md) | Ad blocker for Chrome with self-updating rules and no dependencies. Pre-release | JavaScript · Chrome Manifest V3 · Node test runner |
 | [Gaia's Cradle](projects/gaias-cradle.md) | Creature breeding and genetics survival simulation | Unity · C# · Blender |
 
 ## Code samples
@@ -44,6 +46,7 @@ schemas or security controls.
 | [`samples/privacy-predicate`](samples/privacy-predicate) | Two parts of a system disagreed about when to hide someone's name. I replaced both rules with one pure function that fails closed, and tested it against every input combination instead of grepping the source |
 | [`samples/delivery-simulation`](samples/delivery-simulation) | A bug that lived between two correct functions. I found it by simulating the decision the way production runs it, then checked an invariant across every device combination |
 | [`samples/llm-completion-guard`](samples/llm-completion-guard) | Support replies from a language model were getting cut off mid-sentence. This is the check that decides whether a reply is finished enough to send, with a test for each rule |
+| [`samples/spoken-reply-stream`](samples/spoken-reply-stream) | On a phone call, waiting for a full answer is silence. This speaks a reply while the JSON around it is still arriving, and its test cuts the stream in every possible place |
 | [`samples/motion-system`](samples/motion-system) | The shared animation components for a whole platform, with reduced motion and server rendering handled from the start, and the layout rule that shaped them |
 
 ## Open-source projects

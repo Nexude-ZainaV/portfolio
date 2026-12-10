@@ -13,8 +13,8 @@ It started as a web game. I rebuilt it from scratch in Godot 4 (pure
 GDScript), Windows and Steam first, with Android next. It has six languages
 and optional online PvP, where a server replays every fight before it counts.
 
-Status: on Steam in Early Access since October 28, 2026. Android has a
-test build but no store listing yet.
+Status: on Steam in Early Access since October 28, 2026. Android has been
+through a closed test on Google Play and isn't publicly released yet.
 
 My role: designer and engineer. Everything from the physics to the store page.
 
@@ -96,6 +96,17 @@ system requirements come from measured frame times, not guesses. What still
 fails: the full-arena check on High is around 38 ms at p95 against a 16.7 ms
 target, and every number so far is from one desktop GPU. I haven't measured on
 a real phone yet.
+
+### Making it readable on a phone
+The game was designed for a monitor, so the Android build got its own pass.
+Text is 1.5 times larger on phones, and everything you tap is at least 48
+units of touch space, the size Android recommends. Only the type grows, so the
+desktop layout is untouched.
+
+An earlier audit had reported body text at 8 to 9 units. Before redesigning
+around that number I checked how it was measured, and it came from a canvas
+that no phone uses. The real size was 14. The captures and tests now draw at
+the size of two real phones, so the next measurement starts from the truth.
 
 ### A release build that only ships the game
 A custom export step strips internal notes out of the JSON and minifies it

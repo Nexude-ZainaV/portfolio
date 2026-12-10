@@ -171,6 +171,16 @@ being queued but not mail already in the queue. Email is now opt-in per
 announcement, the switch reaches the delivery loop too, and a regression test
 pins both.
 
+### A backup too big to share
+The Android app handed a diary backup to the share sheet as text. Android
+passes that text between apps through a small shared buffer, and a large one
+crashes the app, so exports had a cap of 200,000 characters. That's a bad
+limit on a backup: the people with the most to lose hit it first. The app now
+writes a real file and shares its address instead of its contents, so any size
+works and the file opens in Drive, email or Files. Phones still on an older
+version load the same pages without the file plugin, so they keep the old path
+and its cap.
+
 ### Offline without lying
 Some Android WebViews report "online" behind a dead connection, or never
 report coming back. So the app believes "offline" straight away, but confirms
