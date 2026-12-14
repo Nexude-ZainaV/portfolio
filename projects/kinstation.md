@@ -54,6 +54,33 @@ Among them: password reset answered with an error in production builds only.
 The test suite went from 445 tests after the first round to 667 after the last. Every fix has a test
 that fails when the fix is removed.
 
+### The bugs that don't crash anything
+In December I audited it again, this time for what goes wrong quietly: jobs
+that run twice, waits with no end, and a deploy that trusts the database. The
+fixes went in as five pull requests (correctness, interface, discovery,
+findability and reliability), each with its tests. Three of the findings:
+
+- Care reminders went out for records due in exactly 7 or 1 days, and nothing
+  recorded a send. One missed run lost those reminders, and a second run sent
+  them twice. Each reminder is now a row with a unique key (record, due date
+  and window), claimed before the email, stamped after it and released if the
+  send fails. A late run catches up, and a repeated run sends nothing.
+- Nothing limited a database wait, so ten stuck queries could hold all ten
+  connections and every page would queue behind them. Queries now stop at 15
+  seconds, and a request waits at most 5 seconds for a connection. My first
+  version of that fix had a side effect I only saw by measuring it: the
+  driver's socket limit is an inactivity timer, so idle connections were
+  killed and reopened every 30 seconds, 40 new connections in 65 quiet
+  seconds. Idle connections now close after 20 seconds, and the same test
+  opens 2.
+- Migrations are applied by hand, so new code could go live before its column
+  existed. The deploy now asks for the migration status from the new release,
+  before it builds, and stops on a missing or failed migration. A related
+  check found four indexes that existed only in hand-written SQL, which the
+  next generated migration would have dropped.
+
+The suite is at 885 tests now.
+
 ### Naming an animal from a photo
 Take a photo of an animal, plant or coral, and the matching encyclopedia page
 opens, or the closest matches show as picture cards. The browser shrinks the

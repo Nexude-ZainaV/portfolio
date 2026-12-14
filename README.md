@@ -31,7 +31,7 @@ that work and made to run on their own.
 | [Missed-Call Rescue](projects/missed-call-rescue.md) | Answers a small business's missed calls by text or voice and turns them into leads. In development, 684 unit tests | Next.js 16 · React 19 · TypeScript · Node.js · WebSockets · MySQL · Prisma · Twilio · Stripe |
 | [Stellar Forge](projects/stellar-forge.md) | Physics auto battler where you forge stars and planets. On Steam in Early Access since October 28, 2026 | Godot 4 · GDScript · TypeScript (match server) |
 | [Trovio](projects/trovio.md) | Collection and inventory platform: catalogue, share and value what you collect | Next.js 16 · React 19 · TypeScript · MySQL 8 · Capacitor 7 · PWA |
-| [KinStation](projects/kinstation.md) | Pet information platform: encyclopedia, medical history, first aid, directories. Live, with a four-round security review | Next.js 16 · React 19 · TypeScript · Prisma · MySQL · GitHub Actions |
+| [KinStation](projects/kinstation.md) | Pet information platform: encyclopedia, medical history, first aid, directories. Live, with a four-round security review and a reliability audit, 885 tests | Next.js 16 · React 19 · TypeScript · Prisma · MySQL · GitHub Actions |
 | [Marginalize](projects/marginalize.md) | Ad blocker for Chrome with self-updating rules and no dependencies. Pre-release | JavaScript · Chrome Manifest V3 · Node test runner |
 | [Gaia's Cradle](projects/gaias-cradle.md) | Creature breeding and genetics survival simulation | Unity · C# · Blender |
 
